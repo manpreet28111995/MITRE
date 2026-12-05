@@ -1,0 +1,253 @@
+{
+ "fusion_params": {
+  "a": 0.0,
+  "T": 0.02,
+  "val_acc": 0.86,
+  "n_val": 300
+ },
+ "Retriever only (fused top-1)": {
+  "acc": 0.8816666666666667,
+  "ci": [
+   0.8505729710902125,
+   0.9098070914277951
+  ],
+  "macro_f1": 0.8115430629090489,
+  "ece": 0.09098010685148562,
+  "n": 600
+ },
+ "candidate_recall@5": 0.95,
+ "LLM-MITRE (retrieval + LLM rerank, fused)": {
+  "acc": 0.8816666666666667,
+  "ci": [
+   0.8505729710902125,
+   0.9098070914277951
+  ],
+  "macro_f1": 0.8115430629090489,
+  "ece": 0.11420918608805009,
+  "n": 600
+ },
+ "LLM rerank only (no score fusion)": {
+  "acc": 0.81,
+  "ci": [
+   0.7793325213324886,
+   0.8345023514571073
+  ],
+  "macro_f1": 0.7903393663014822,
+  "ece": 0.11575172214660999,
+  "n": 600
+ },
+ "LLM argmax, full prompt (1.5B)": {
+  "acc": 0.81,
+  "ci": [
+   0.7793325213324886,
+   0.8345023514571073
+  ],
+  "macro_f1": 0.7903393663014822,
+  "ece": 0.11575172214660999,
+  "n": 600
+ },
+ "LLM argmax, no exemplar shots in prompt": {
+  "acc": 0.57,
+  "ci": [
+   0.5045409884874951,
+   0.6268669429682932
+  ],
+  "macro_f1": 0.5993966143864982,
+  "ece": 0.3142523809237408,
+  "n": 600
+ },
+ "LLM argmax, 0.5B model": {
+  "acc": 0.8833333333333333,
+  "ci": [
+   0.8525174944529783,
+   0.9115091769277884
+  ],
+  "macro_f1": 0.8134636183652738,
+  "ece": 0.03826059608814938,
+  "n": 600
+ },
+ "fusion_params LoRA, position-ordered training": {
+  "a": 0.0,
+  "T": 0.02,
+  "val_acc": 0.86,
+  "n_val": 300
+ },
+ "LoRA, position-ordered training, fused": {
+  "acc": 0.8816666666666667,
+  "ci": [
+   0.8505729710902125,
+   0.9098070914277951
+  ],
+  "macro_f1": 0.8115430629090489,
+  "ece": 0.11420918608805009,
+  "n": 600
+ },
+ "LoRA, position-ordered training, LLM argmax": {
+  "acc": 0.8783333333333333,
+  "ci": [
+   0.8479981566578149,
+   0.9048733124475163
+  ],
+  "macro_f1": 0.8112820657874009,
+  "ece": 0.09640929663252545,
+  "n": 600
+ },
+ "fusion_params LoRA, shuffled training": {
+  "a": 0.0,
+  "T": 0.02,
+  "val_acc": 0.86,
+  "n_val": 300
+ },
+ "LoRA, shuffled training, fused": {
+  "acc": 0.8816666666666667,
+  "ci": [
+   0.8505729710902125,
+   0.9098070914277951
+  ],
+  "macro_f1": 0.8115430629090489,
+  "ece": 0.11420918608805009,
+  "n": 600
+ },
+ "LoRA, shuffled training, LLM argmax": {
+  "acc": 0.8716666666666667,
+  "ci": [
+   0.8372093023255814,
+   0.8989907215477249
+  ],
+  "macro_f1": 0.8044705391926888,
+  "ece": 0.09434169279632967,
+  "n": 600
+ },
+ "Docs-only RAG (no exemplars, zero-shot retriever)": {
+  "acc": 0.2783333333333333,
+  "ci": [
+   0.2112086658179899,
+   0.34163487297241596
+  ],
+  "macro_f1": 0.39042635135632175,
+  "ece": 0.43047756851392627,
+  "n": 600
+ },
+ "Docs-only RAG, LLM argmax": {
+  "acc": 0.3333333333333333,
+  "ci": [
+   0.2845510933557611,
+   0.3824795081967213
+  ],
+  "macro_f1": 0.4435288880613893,
+  "ece": null,
+  "n": 600
+ },
+ "LLM zero-shot, no retrieval (ID generation)": {
+  "acc": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "macro_f1": 0.0,
+  "ece": null,
+  "n": 600,
+  "parent_acc": 0.01,
+  "valid_id_rate": 0.19833333333333333
+ },
+ "TF-IDF + logistic regression": {
+  "acc": 0.8283333333333334,
+  "ci": [
+   0.7809740676629437,
+   0.8719952196303354
+  ],
+  "macro_f1": 0.7071424282553944,
+  "ece": 0.06549853509449009,
+  "n": 600
+ },
+ "SecureBERT fine-tuned": {
+  "acc": 0.8266666666666667,
+  "ci": [
+   0.7915127370385674,
+   0.8574713986464712
+  ],
+  "macro_f1": 0.6426655781110321,
+  "ece": 0.11881942772616944,
+  "n": 600
+ },
+ "significance_vs_main": {
+  "Retriever only (fused top-1)": {
+   "diff": 0.0,
+   "p": 1.0
+  },
+  "LLM rerank only (no score fusion)": {
+   "diff": 0.07166666666666667,
+   "p": 0.00025
+  },
+  "LLM argmax, full prompt (1.5B)": {
+   "diff": 0.07166666666666667,
+   "p": 0.00025
+  },
+  "LLM argmax, no exemplar shots in prompt": {
+   "diff": 0.31166666666666665,
+   "p": 0.00025
+  },
+  "LLM argmax, 0.5B model": {
+   "diff": -0.0016666666666666668,
+   "p": 0.7105
+  },
+  "LoRA, position-ordered training, fused": {
+   "diff": 0.0,
+   "p": 1.0
+  },
+  "LoRA, position-ordered training, LLM argmax": {
+   "diff": 0.0033333333333333335,
+   "p": 0.4535
+  },
+  "LoRA, shuffled training, fused": {
+   "diff": 0.0,
+   "p": 1.0
+  },
+  "LoRA, shuffled training, LLM argmax": {
+   "diff": 0.01,
+   "p": 0.0265
+  },
+  "Docs-only RAG (no exemplars, zero-shot retriever)": {
+   "diff": 0.6033333333333334,
+   "p": 0.00025
+  },
+  "LLM zero-shot, no retrieval (ID generation)": {
+   "diff": 0.8816666666666667,
+   "p": 0.00025
+  },
+  "TF-IDF + logistic regression": {
+   "diff": 0.05333333333333334,
+   "p": 0.00025
+  },
+  "SecureBERT fine-tuned": {
+   "diff": 0.055,
+   "p": 0.001
+  }
+ },
+ "by_overlap": {
+  "LLM-MITRE (retrieval + LLM rerank, fused)/unseen_text": {
+   "acc": 0.8734177215189873,
+   "n": 553
+  },
+  "LLM-MITRE (retrieval + LLM rerank, fused)/seen_text": {
+   "acc": 0.9787234042553191,
+   "n": 47
+  },
+  "Retriever only (fused top-1)/unseen_text": {
+   "acc": 0.8734177215189873,
+   "n": 553
+  },
+  "Retriever only (fused top-1)/seen_text": {
+   "acc": 0.9787234042553191,
+   "n": 47
+  },
+  "TF-IDF + logistic regression/unseen_text": {
+   "acc": 0.8173598553345389,
+   "n": 553
+  },
+  "TF-IDF + logistic regression/seen_text": {
+   "acc": 0.9574468085106383,
+   "n": 47
+  }
+ }
+}

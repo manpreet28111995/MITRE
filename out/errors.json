@@ -1,0 +1,68 @@
+{
+ "n_test": 1120,
+ "n_wrong": 125,
+ "gold_in_top5": 75,
+ "categories": {
+  "different tactic": 87,
+  "shared tactic": 38
+ },
+ "predicted_unseen_label": 0,
+ "top_pairs": [
+  [
+   "T1027",
+   "Obfuscated Files or Information",
+   "T1055",
+   "Process Injection",
+   8
+  ],
+  [
+   "T1027",
+   "Obfuscated Files or Information",
+   "T1070.004",
+   "File Deletion",
+   5
+  ],
+  [
+   "T1021.001",
+   "Remote Desktop Protocol",
+   "T1090",
+   "Proxy",
+   4
+  ],
+  [
+   "T1570",
+   "Lateral Tool Transfer",
+   "T1219",
+   "Remote Access Software",
+   4
+  ],
+  [
+   "T1027",
+   "Obfuscated Files or Information",
+   "T1140",
+   "Deobfuscate/Decode Files or Information",
+   4
+  ],
+  [
+   "T1573.001",
+   "Symmetric Cryptography",
+   "T1140",
+   "Deobfuscate/Decode Files or Information",
+   4
+  ],
+  [
+   "T1570",
+   "Lateral Tool Transfer",
+   "T1569.002",
+   "Service Execution",
+   3
+  ],
+  [
+   "T1074.001",
+   "Local Data Staging",
+   "T1083",
+   "File and Directory Discovery",
+   3
+  ]
+ ]
+}

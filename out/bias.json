@@ -1,0 +1,58 @@
+{
+ "1.5B zero-shot": {
+  "n": 600,
+  "acc": 0.81,
+  "picks_first": 0.8716666666666667,
+  "gold_first": 0.8816666666666667,
+  "acc_when_gold_not_first": 0.24390243902439024,
+  "n_gold_not_first": 41
+ },
+ "0.5B zero-shot": {
+  "n": 600,
+  "acc": 0.8833333333333333,
+  "picks_first": 0.9983333333333333,
+  "gold_first": 0.8816666666666667,
+  "acc_when_gold_not_first": 0.024390243902439025,
+  "n_gold_not_first": 41
+ },
+ "1.5B no exemplars": {
+  "n": 600,
+  "acc": 0.57,
+  "picks_first": 0.58,
+  "gold_first": 0.8816666666666667,
+  "acc_when_gold_not_first": 0.4634146341463415,
+  "n_gold_not_first": 41
+ },
+ "1.5B LoRA": {
+  "n": 600,
+  "acc": 0.8783333333333333,
+  "picks_first": 0.99,
+  "gold_first": 0.8816666666666667,
+  "acc_when_gold_not_first": 0.024390243902439025,
+  "n_gold_not_first": 41
+ },
+ "1.5B LoRA shuffled": {
+  "n": 600,
+  "acc": 0.8716666666666667,
+  "picks_first": 0.9683333333333334,
+  "gold_first": 0.8816666666666667,
+  "acc_when_gold_not_first": 0.12195121951219512,
+  "n_gold_not_first": 41
+ },
+ "1.5B LoRA shuffled, reversed order": {
+  "n": 600,
+  "acc": 0.8683333333333333,
+  "picks_first": 0.0016666666666666668,
+  "gold_first": 0.0016666666666666668,
+  "acc_when_gold_not_first": 0.9156414762741653,
+  "n_gold_not_first": 569
+ },
+ "1.5B reversed order": {
+  "n": 600,
+  "acc": 0.27166666666666667,
+  "picks_first": 0.115,
+  "gold_first": 0.0016666666666666668,
+  "acc_when_gold_not_first": 0.28646748681898065,
+  "n_gold_not_first": 569
+ }
+}
